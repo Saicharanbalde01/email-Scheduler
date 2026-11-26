@@ -61,13 +61,6 @@ cd frontend
 npm install
 npm run dev
 ```
-
-## Environment Variables
-
-Configure your backend `.env` file with the required environment variables, such as your MongoDB connection string.
-
-Never upload your `.env` file or database credentials to GitHub.
-
 ## Author
 
 Created as a Full Stack Development Project.
